@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #a9336e, #1f1f1f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player {
+    width: 320px;
+    background: #190e51;
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+    box-shadow: 0 15px 40px rgba(64, 17, 114, 0.6);
+    transition: transform 0.3s;
+}
+
+.player:hover {
+    transform: scale(1.02);
+}
+
+.album-art {
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.album-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.song-info {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.song-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.song-info p {
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 5px;
+    background: #333;
+    border-radius: 5px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.progress {
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(90deg, #1db954, #1ed760);
+    transition: width 0.4s;
+}
+
+.progress-bar:hover .progress {
+    width: 70%;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.control {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.control:hover {
+    transform: scale(1.2);
+    color: #1db954;
+}
+
+.play {
+    font-size: 28px;
+    background: #1db954;
+    color: black;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play:hover {
+    background: #1ed760;
+}
